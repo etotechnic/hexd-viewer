@@ -69,6 +69,11 @@ The suite covers width validation, offset stepping, gutter masking, empty input,
 - Bytes outside `0x20..=0x7e` render as `.`.
 - Only one input file is accepted per run.
 
+## Known limitations
+
+- The whole file is read into memory before the first row is printed.
+- Offsets are zero padded to eight digits and grow wider past 4 GiB.
+
 ## License
 
 MIT, see LICENSE.
